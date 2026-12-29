@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanvir Ansari, software developer</title>
+<meta name="description" content="Software developer in Mumbai working with Python, Kotlin, SQL and AWS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><strong><a href="/">Tanvir Ansari</a></strong><a href="#projects">Projects</a><a href="#about">Experience</a><a href="#contact">Contact</a></header>
+<main id="main">
+<div class="wrap hero"><h1>Software developer in Python and Kotlin.</h1><p>I built an Android assistant that lets visually impaired people use their phone by voice, and a Python web application that runs on AWS.</p><div class="actions"><a class="button" href="resume/Tanvir_Ansari_Developer_Resume.pdf">Download developer resume</a><a href="https://github.com/tanvirans002-create">See my GitHub</a></div></div>
+<div class="paving" aria-hidden="true"></div>
+<section class="demo" id="demo"><div class="wrap">
+<div><h2>Try the voice assistant</h2><p>Pick a command to see how my Android app responds. This is a simulation of the replies in the app's code.</p>
+<div class="commands">
+<button type="button" data-command="open youtube and search cats" aria-pressed="true">Open youtube and search cats</button>
+<button type="button" data-command="open whatsapp" aria-pressed="false">Open whatsapp</button>
+<button type="button" data-command="open whatsapp and search john" aria-pressed="false">Open whatsapp and search john</button>
+<button type="button" data-command="search weather in mumbai" aria-pressed="false">Search weather in mumbai</button>
+<button type="button" data-command="call john" aria-pressed="false">Call john</button>
+</div></div>
+<div class="reply" aria-live="polite">
+<div><p>The app says</p><q id="says">Searching YouTube for cats</q></div>
+<div><p id="does">Opens the YouTube app straight on the search results.</p></div>
+</div></div></section><section id="projects"><div class="wrap"><h2>Projects</h2>
+<article class="project">
+<div><h3>Android voice assistant</h3><p class="meta">Kotlin, Accessibility Service, SpeechRecognizer, Text-to-Speech, Jetpack Compose</p><p class="links"><a href="https://github.com/tanvirans002-create/android_voice_assistant">View code</a></p></div>
+<ul>
+<li>Lets visually impaired users control their phone by voice, from any screen, by pressing Volume Up three times.</li>
+<li>Opens installed apps, searches YouTube, WhatsApp and the web, and finds contacts to dial.</li>
+<li>WhatsApp has no public way for other apps to search it, so the service finds the search box on screen and fills it in.</li>
+</ul></article>
+<article class="project">
+<div><h3>Three-tier web application</h3><p class="meta">Python, Flask, MySQL, AWS</p><p class="links"><a href="https://github.com/tanvirans002-create/aws-3tier-webapp">View code</a></p></div>
+<ul>
+<li>A Flask app that records each visit in a MySQL database and shows which server answered.</li>
+<li>Reads its database password from AWS Secrets Manager at runtime, so no password is stored in the code.</li>
+<li>Kept working through a server shutdown and a database failover, with no data lost.</li>
+</ul></article>
+<article class="project">
+<div><h3>This website and its pipeline</h3><p class="meta">GitHub Actions, S3, CloudFront, IAM OIDC</p><p class="links"><a href="https://github.com/tanvirans002-create/aws-static-portfolio">View code</a></p></div>
+<ul>
+<li>Every push to the main branch publishes this site automatically.</li>
+<li>GitHub gets short-lived AWS credentials for each run, so no access keys are stored anywhere.</li>
+<li>The files sit in a private S3 bucket that only CloudFront can read.</li>
+</ul></article></div></section><section id="skills"><div class="wrap"><h2>Skills</h2><dl class="facts"><dt>Programming</dt><dd>Python (Flask, boto3), Kotlin, SQL (MySQL), HTML</dd><dt>Android</dt><dd>Accessibility Service, SpeechRecognizer, Text-to-Speech, Intents, Jetpack Compose</dd><dt>Tools</dt><dd>Git, GitHub Actions, Linux, Bash, Android Studio, Gradle</dd><dt>Cloud</dt><dd>AWS EC2, S3, RDS, CloudFront, VPC, IAM, Secrets Manager</dd></dl></div></section><section id="about"><div class="wrap"><h2>Experience and education</h2><dl class="facts">
+<dt>Production Team Intern, Jan 2026</dt><dd>Tata Mumbai Marathon. Supported on-site production and logistics, coordinating across teams.</dd>
+<dt>Subject Matter Expert, Oct 2025</dt><dd>IBM Think Event, Mumbai. Presented IBM watsonx AI, data and automation solutions to attendees.</dd>
+<dt>Bachelor of Artificial Intelligence</dt><dd>Transstadia Institute, Mumbai, 2023 to 2026. CGPA 8.4 out of 10.</dd>
+<dt>Certification</dt><dd>AWS Certified Solutions Architect – Associate (SAA-C03), in preparation.</dd>
+</dl></div></section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Contact</h2><ul>
+<li><a href="mailto:ansaritanvir1125@gmail.com">ansaritanvir1125@gmail.com</a></li>
+<li><a href="https://www.linkedin.com/in/tanvir-ansari12">LinkedIn</a></li>
+<li><a href="https://github.com/tanvirans002-create">GitHub</a></li>
+<li>Mumbai, India</li></ul></div></footer>
+<script src="demo.js"></script>
+</body>
+</html>

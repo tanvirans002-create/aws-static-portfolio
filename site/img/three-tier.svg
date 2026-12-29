@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-labelledby="t d">
+<title id="t">Three-tier web application on AWS</title>
+<desc id="d">Visitors reach a load balancer in public subnets. It sends requests to application servers in private subnets across two Availability Zones. The servers use a primary MySQL database that is copied to a standby in the other zone. A NAT gateway gives the servers outbound internet access only.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#10213f"/></marker>
+<style>text{font-family:"Segoe UI",system-ui,Helvetica,Arial,sans-serif;fill:#10213f;font-size:16px}.b{font-weight:700}.s{fill:#46556f;font-size:14px}.l{fill:none;stroke:#10213f;stroke-width:2}</style></defs>
+<rect width="1000" height="640" fill="#fff"/>
+<rect x="430" y="16" width="200" height="44" fill="#10213f"/><text x="530" y="44" text-anchor="middle" class="b" style="fill:#fff">Visitors</text>
+<rect x="20" y="92" width="960" height="530" fill="none" stroke="#10213f" stroke-width="2"/><text x="36" y="118" class="b">VPC 10.0.0.0/16</text>
+<rect x="190" y="104" width="380" height="506" fill="none" stroke="#46556f" stroke-dasharray="6 5"/><rect x="586" y="104" width="380" height="506" fill="none" stroke="#46556f" stroke-dasharray="6 5"/>
+<text x="204" y="126" class="s">Zone us-east-1a</text><text x="952" y="126" text-anchor="end" class="s">Zone us-east-1b</text>
+<rect x="36" y="142" width="918" height="128" fill="#fff3c9"/><rect x="36" y="290" width="918" height="140" fill="#eaf0f9"/><rect x="36" y="450" width="918" height="146" fill="#dfe7f3"/>
+<text x="50" y="170" class="b">Public</text><text x="50" y="192" class="s">Open to the</text><text x="50" y="210" class="s">internet</text>
+<text x="50" y="318" class="b">Private app</text><text x="50" y="340" class="s">Outbound only,</text><text x="50" y="358" class="s">no public IPs</text>
+<text x="50" y="478" class="b">Isolated data</text><text x="50" y="500" class="s">No internet</text><text x="50" y="518" class="s">route at all</text>
+<g fill="#fff" stroke="#10213f" stroke-width="2"><rect x="410" y="180" width="340" height="62"/><rect x="204" y="180" width="150" height="62"/><rect x="250" y="336" width="250" height="66"/><rect x="660" y="336" width="250" height="66"/><rect x="250" y="498" width="250" height="66"/><rect x="660" y="498" width="250" height="66"/></g>
+<text x="580" y="207" text-anchor="middle" class="b">Application Load Balancer</text><text x="580" y="228" text-anchor="middle" class="s">Accepts web traffic</text>
+<text x="279" y="207" text-anchor="middle" class="b">NAT gateway</text><text x="279" y="228" text-anchor="middle" class="s">Outbound traffic</text>
+<text x="375" y="364" text-anchor="middle" class="b">Flask app servers</text><text x="375" y="386" text-anchor="middle" class="s">EC2 in an Auto Scaling group</text>
+<text x="785" y="364" text-anchor="middle" class="b">Flask app servers</text><text x="785" y="386" text-anchor="middle" class="s">2 servers, up to 4 in total</text>
+<text x="375" y="526" text-anchor="middle" class="b">MySQL primary</text><text x="375" y="548" text-anchor="middle" class="s">Amazon RDS</text>
+<text x="785" y="526" text-anchor="middle" class="b">MySQL standby</text><text x="785" y="548" text-anchor="middle" class="s">Takes over on failure</text>
+<g class="l"><path d="M530 60V178" marker-end="url(#a)"/><path d="M470 242V334" marker-end="url(#a)"/><path d="M700 242V334" marker-end="url(#a)"/><path d="M279 336V244" marker-end="url(#a)"/><path d="M375 402V496" marker-end="url(#a)"/><path d="M690 402V440H450V496" marker-end="url(#a)"/><path d="M500 531H658" stroke-dasharray="6 5" marker-end="url(#a)"/></g>
+<text x="579" y="520" text-anchor="middle" class="s">live copy</text>
+</svg>

@@ -1,6 +1,6 @@
 # AWS Static Portfolio: S3 + CloudFront + GitHub Actions (OIDC)
 
-A static site hosted on a **private** S3 bucket, served globally through **CloudFront** with Origin Access Control, and deployed automatically on every push to `main` by **GitHub Actions using OIDC**. No AWS access keys are stored anywhere.
+My portfolio website, hosted on a **private** S3 bucket, served globally through **CloudFront** with Origin Access Control, and deployed automatically on every push to `main` by **GitHub Actions using OIDC**. No AWS access keys are stored anywhere.
 
 **Live:** https://d1p6yrpzt1uwnz.cloudfront.net
 
@@ -80,7 +80,10 @@ Built as hands-on practice for the AWS Certified Solutions Architect – Associa
 ├── docs
 |   ├──architecture.svg           # architecture diagram
 ├── site/
-│   ├── index.html ├                # learning-log page
+│   ├── index.html                 # home page
+│   ├── developer.html, cloud.html # role-specific pages
+│   ├── style.css, demo.js         # styles and voice-command demo
+│   ├── fonts/, img/, resume/      # assets
 │   └── error.html                 # custom 403/404 page
 └── README.md
 ```
@@ -131,7 +134,7 @@ It can also be run manually from the Actions tab (`workflow_dispatch`).
 
 ## Cost
 
-Effectively a few cents a month at portfolio traffic levels: S3 storage for two small files, CloudFront data transfer, and invalidations (the first 1,000 paths per month are free; `/*` counts as one path). No NAT gateways, load balancers or always-on compute.
+Effectively a few cents a month at portfolio traffic levels: S3 storage for a few small files, CloudFront data transfer, and invalidations (the first 1,000 paths per month are free; `/*` counts as one path). No NAT gateways, load balancers or always-on compute.
 
 ---
 

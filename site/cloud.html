@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanvir Ansari, cloud engineer</title>
+<meta name="description" content="Cloud engineer in Mumbai working with AWS networking, scaling, security and CI/CD.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><strong><a href="/">Tanvir Ansari</a></strong><a href="#tests">Tests</a><a href="#projects">Projects</a><a href="#about">Experience</a><a href="#contact">Contact</a></header>
+<main id="main">
+<div class="wrap hero"><h1>I build on AWS, then test what breaks.</h1><p>I designed a web application across two AWS zones, then shut down its servers and failed over its database to prove it keeps running.</p><div class="actions"><a class="button" href="resume/Tanvir_Ansari_Cloud_Resume.pdf">Download cloud resume</a><a href="https://github.com/tanvirans002-create">See my GitHub</a></div></div>
+<div class="paving" aria-hidden="true"></div>
+<section id="architecture"><div class="wrap"><h2>How it's built</h2>
+<figure><img src="img/three-tier.svg" width="1000" height="640" alt="Diagram: visitors reach a load balancer in public subnets, which sends requests to Flask servers in private subnets in two zones. The servers use a primary MySQL database with a standby copy in the second zone.">
+<figcaption>The servers and the database each have a second copy in another zone, ready to take over.</figcaption></figure></div></section>
+<section id="tests"><div class="wrap"><h2>What happened when I broke it</h2><div class="scroll"><table>
+<thead><tr><th>What I did</th><th>What happened</th></tr></thead><tbody>
+<tr><td>Shut down a running server</td><td>The site stayed up, and a replacement server started automatically</td></tr>
+<tr><td>Overloaded the processors</td><td>The group grew from 2 servers to 4</td></tr>
+<tr><td>Forced a database failover</td><td>The standby took over, the app reconnected and no data was lost</td></tr>
+</tbody></table></div></div></section><section id="projects"><div class="wrap"><h2>Projects</h2>
+<article class="project">
+<div><h3>Three-tier web application</h3><p class="meta">VPC, Load Balancer, EC2 Auto Scaling, RDS MySQL Multi-AZ, Secrets Manager, Systems Manager</p><p class="links"><a href="https://github.com/tanvirans002-create/aws-3tier-webapp">View code and screenshots</a></p></div>
+<ul>
+<li>Designed a network across two Availability Zones with public, private and isolated subnets.</li>
+<li>Allowed each layer to accept traffic only from the layer in front of it, using linked security groups.</li>
+<li>Removed SSH completely. Admin access goes through Session Manager, and the database password is created and rotated by AWS.</li>
+<li>Built, tested and taken down the same day to control cost. The evidence is in the repository.</li>
+</ul></article>
+<article class="project">
+<div><h3>This website and its pipeline</h3><p class="meta">GitHub Actions, S3, CloudFront, IAM OIDC</p><p class="links"><a href="https://github.com/tanvirans002-create/aws-static-portfolio">View code</a></p></div>
+<ul>
+<li>Every push to the main branch publishes this site automatically.</li>
+<li>GitHub gets short-lived AWS credentials for each run, so no access keys are stored anywhere.</li>
+<li>The files sit in a private S3 bucket that only CloudFront can read.</li>
+</ul></article>
+<article class="project">
+<div><h3>Android voice assistant</h3><p class="meta">Kotlin, Accessibility Service, SpeechRecognizer, Text-to-Speech, Jetpack Compose</p><p class="links"><a href="https://github.com/tanvirans002-create/android_voice_assistant">View code</a></p></div>
+<ul>
+<li>Lets visually impaired users control their phone by voice, from any screen, by pressing Volume Up three times.</li>
+<li>Opens installed apps, searches YouTube, WhatsApp and the web, and finds contacts to dial.</li>
+<li>WhatsApp has no public way for other apps to search it, so the service finds the search box on screen and fills it in.</li>
+</ul></article></div></section><section id="skills"><div class="wrap"><h2>Skills</h2><dl class="facts"><dt>Compute and data</dt><dd>EC2, Auto Scaling, Application Load Balancer, RDS for MySQL (Multi-AZ), S3</dd><dt>Networking</dt><dd>VPC, subnets, route tables, NAT and Internet Gateways, security groups, VPC endpoints, CloudFront</dd><dt>Security and operations</dt><dd>IAM, OIDC, Secrets Manager, Systems Manager, CloudWatch, VPC Flow Logs</dd><dt>Tools</dt><dd>Git, GitHub Actions, Linux, Bash, Python, SQL</dd></dl></div></section><section id="about"><div class="wrap"><h2>Experience and education</h2><dl class="facts">
+<dt>Production Team Intern, Jan 2026</dt><dd>Tata Mumbai Marathon. Supported on-site production and logistics, coordinating across teams.</dd>
+<dt>Subject Matter Expert, Oct 2025</dt><dd>IBM Think Event, Mumbai. Presented IBM watsonx AI, data and automation solutions to attendees.</dd>
+<dt>Bachelor of Artificial Intelligence</dt><dd>Transstadia Institute, Mumbai, 2023 to 2026. CGPA 8.4 out of 10.</dd>
+<dt>Certification</dt><dd>AWS Certified Solutions Architect – Associate (SAA-C03), in preparation.</dd>
+</dl></div></section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Contact</h2><ul>
+<li><a href="mailto:ansaritanvir1125@gmail.com">ansaritanvir1125@gmail.com</a></li>
+<li><a href="https://www.linkedin.com/in/tanvir-ansari12">LinkedIn</a></li>
+<li><a href="https://github.com/tanvirans002-create">GitHub</a></li>
+<li>Mumbai, India</li></ul></div></footer>
+
+</body>
+</html>
